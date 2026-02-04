@@ -10,6 +10,7 @@ SaiUser 6.x 用户中心
 
 ## 鸣谢
 
+- [saiadmin](https://saithink.top/) - 是一款用PHP开发的基于workerman开发的高性能HTTP服务框架。
 - [wot-ui](https://wot-ui.cn/) - 感谢 wot-ui 团队为 uni-app 开发体验优化做出的贡献。
 - [wot-starter](https://starter.wot-ui.cn/) - 感谢 wot-starter 团队为 uni-app 开发体验优化做出的贡献。
 - [uni-helper](https://github.com/uni-helper) - 感谢 uni-helper 团队为 uni-app 开发体验优化做出的贡献。
